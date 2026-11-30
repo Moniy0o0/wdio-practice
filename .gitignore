@@ -1,1 +1,10 @@
-.wdio/session/
+node_modules/
+.env
+.wdio/
+logs/
+results/
+debug/
+allure-results/
+allure-report/
+*.log
+step.png
