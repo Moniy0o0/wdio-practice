@@ -1,6 +1,6 @@
-WebDriver Automation Practice
+# WebDriver Automation Practice
 
-About This Project
+## About This Project
 
 This is a personal project created to learn and practice test automation using WebdriverIO.
 
@@ -9,7 +9,7 @@ The main goal is to improve my skills in JavaScript, TypeScript, browser automat
 This project is a work in progress, and new test scenarios and features will be added gradually.
 
 
-Technologies Used
+## Technologies Used
 - WebdriverIO: Browser automation and test execution
 - JavaScript / TypeScript: Programming languages
 - Cucumber: Behavior-driven development (BDD)
@@ -17,8 +17,20 @@ Technologies Used
 - Chai: Assertions
 - Google Chrome: Browser for test execution
 
+## Test Scenarios
 
-🗂️ Project Structure
+### DuckDuckGo Search Test
+
+This test verifies the basic DuckDuckGo search workflow:
+
+1. Open DuckDuckGo.
+2. Enter a search term.
+3. Click on the first search result.
+4. Verify the browser URL.
+
+
+## 🗂️ Project Structure
+```text
 wdio-practice/
 │
 ├── test/
@@ -30,32 +42,41 @@ wdio-practice/
 ├── package-lock.json
 ├── tsconfig.json
 └── README.md
+```
 
-⚙️  Installation
+## ⚙️Installation
 
-1. Clone the repository
-
+### Clone the repository
+```bash
 git clone https://github.com/Moniy0o0/wdio-practice.git
+```
 
-2. Navigate to the project directory
+### Navigate to the project directory
 
+```bash
 cd wdio-practice
+ ```
 
-3. Install dependencies
+### Install dependencies
 
+```bash
 npm install
+ ```
  
-4.Running Tests
+### Running Tests
 
 To run the tests, use:
+```bash
 npm run wdio
+ ```
 
-Project Status
+## Project Status
 
 This project is currently under development.
 
 New automated tests and scenarios will be added as I continue learning and practicing WebdriverIO.
 
-Author
+## Author
 
-Created by "Moniy0o0" (https://github.com/Moniy0o0)
+Created by 
+[Moniy0o0](https://github.com/Moniy0o0)

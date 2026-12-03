@@ -2,7 +2,7 @@ import { Given, When, Then } from "@cucumber/cucumber";
 import { expect } from "chai";
 
 
-Given(/^Google page is opened$/, async function () {
+Given(/^DuckDuckGo page is opened$/, async function () {
 
     await browser.url("https://duckduckgo.com/");
 
