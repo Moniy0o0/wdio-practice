@@ -29,6 +29,18 @@ This test verifies the basic DuckDuckGo search workflow:
 4. Verify the browser URL.
 
 
+### SauceDemo Login Test
+
+This test verifies the login functionality using different user accounts.
+
+The test covers two scenarios:
+
+1. Standard User: Verify that a valid user can log in successfully and access the Products page.
+2. Locked Out User: Verify that a locked-out user cannot log in and receives an error message.
+
+This test uses Cucumber Scenario Outline to execute the same login scenario with different test data.
+
+
 ## 🗂️ Project Structure
 ```text
 wdio-practice/
